@@ -19,7 +19,16 @@ If git is installed on your machine you can simply execute
 ```console
 git clone https://github.com/Bra-A-Ket/QFTools.git
 ```
-After you downloaded all necessary files, open your console in the corresponding folder and try
+This program uses external packages. Please install the following python packages in order to make QFTools work.
+- Itertools is needed to compute all possible combinations of numbers (Wick contractions)
+```console
+python3 -m pip install itertools
+```
+- Numpy for standard array-like calculations
+```console
+python3 -m pip install numpy
+```
+After you downloaded all necessary files and installed the above listed packages, open your console in the corresponding folder and try
 ```console
 python3 qftools.py --version
 ``` 
