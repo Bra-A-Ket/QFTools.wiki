@@ -23,4 +23,4 @@ After you downloaded all necessary files, open your console in the corresponding
 ```console
 python3 qftools.py --version
 ``` 
-This should print the current version of QFTools. If this works perfectly fine, you can go ahead and use all features QFTools.
+This should print the current version of QFTools. If this works perfectly fine, you can go ahead and use all features QFTools. Visit the [Usage-Page](https://github.com/Bra-A-Ket/QFTools/wiki/Usage) to learn more about QFTools.
